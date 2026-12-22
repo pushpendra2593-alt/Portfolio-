@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahatma Gandhi — Portfolio</title>
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a635e;
+      --accent: #c86d2d;
+      --border: #e6dfd5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2b2623, #4a3525);
+      color: #fff;
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      margin-top: 0.6rem;
+      color: #f3e6d8;
+      font-size: 1.1rem;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.4rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .timeline {
+      list-style: none;
+      border-left: 3px solid var(--accent);
+      padding-left: 1.25rem;
+    }
+
+    .timeline li {
+      margin-bottom: 1rem;
+    }
+
+    .year {
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    blockquote {
+      font-style: italic;
+      font-size: 1.15rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 1rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mahatma Gandhi</h1>
+    <p>Mohandas Karamchand Gandhi (1869–1948) • Rashtrapita • Ahimsa aur Satyagraha ke Prati</p>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Parichay</h2>
+      <p>
+        Mahatma Gandhi Bharat ke swatantrata sangram ke mukhya neta aur vishva bhar mein
+        ahimsa (non-violence) tatha satyagraha ke siddhanton ke liye jane jate hain. Unhone
+        satya, swavlamban aur samajik samanta ke madhyam se crores logon ko joda.
+      </p>
+    </section>
+
+    <section>
+      <h2>Mukhya Siddhant</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Satyagraha</h3>
+          <p>Satya aur nyay ke liye shantipurna aur dridh pratirodh.</p>
+        </div>
+        <div class="card">
+          <h3>Ahimsa</h3>
+          <p>Vichar, vani aur karma mein kisi bhi prakar ki hinsa ka tyag.</p>
+        </div>
+        <div class="card">
+          <h3>Swadeshi</h3>
+          <p>Sthaniye udyog, khadi aur aatmanirbhar gram vyavastha ko badhava.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Jeevan Timeline</h2>
+      <ul class="timeline">
+        <li><span
